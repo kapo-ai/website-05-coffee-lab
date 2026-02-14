@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffee Lab Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&family=Lora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <span class="mark">CL</span>
+          <div>
+            <p class="title">Coffee Lab</p>
+            <p class="subtitle">Brew science</p>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false">Menu</button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="index.html#brews">Brews</a>
+          <a href="index.html#schedule">Schedule</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="primary" type="button">Start brew</button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <p class="eyebrow">Brew support</p>
+            <h1>Contact Coffee Lab for tastings and brew coaching.</h1>
+            <p class="lead">
+              Share your setup and bean preferences.
+            </p>
+          </div>
+          <div class="hero-card">
+            <h2>Lab desk</h2>
+            <ul class="contact-list">
+              <li>Email: hello@coffeelab.com</li>
+              <li>Phone: (555) 014-2330</li>
+              <li>Hours: Mon-Sat, 7am-4pm</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="contact-grid">
+          <div class="form-card">
+            <h2>Send a request</h2>
+            <form>
+              <div>
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@email.com" />
+              </div>
+              <div>
+                <label for="topic">Topic</label>
+                <select id="topic">
+                  <option>Brew coaching</option>
+                  <option>Bean sourcing</option>
+                  <option>Cafe partnership</option>
+                </select>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Tell us about your coffee goals"></textarea>
+              </div>
+              <button class="primary" type="submit">Send</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>Best details</h3>
+            <p>Include grinder model, brew method, and taste notes.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Coffee Lab · Daily design challenge.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

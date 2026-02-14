@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffee Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&family=Lora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <span class="mark">CL</span>
+          <div>
+            <p class="title">Coffee Lab</p>
+            <p class="subtitle">Brew science</p>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false">Menu</button>
+        <nav class="site-nav">
+          <a href="#brews">Brews</a>
+          <a href="#notes">Notes</a>
+          <a href="#gear">Gear</a>
+          <a href="#schedule">Schedule</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle>Roast night</button>
+        <button class="primary" type="button">Start brew</button>
+      </header>
+
+      <main>
+        <section class="brew-hero" id="brews">
+          <div class="brew-intro">
+            <p class="eyebrow">Precision cups</p>
+            <h1>Build recipes, dial in grind size, and log every tasting.</h1>
+            <p class="lead">
+              Track ratios, brew time, and flavor notes across weekly roasts.
+            </p>
+            <div class="cta-row">
+              <button class="primary" type="button">New recipe</button>
+              <button class="ghost" type="button">Share notes</button>
+            </div>
+            <div class="brew-metrics">
+              <div>
+                <p class="metric-label">Recipes</p>
+                <p class="metric-value">14</p>
+              </div>
+              <div>
+                <p class="metric-label">Roasts</p>
+                <p class="metric-value">8</p>
+              </div>
+              <div>
+                <p class="metric-label">Tastings</p>
+                <p class="metric-value">22</p>
+              </div>
+            </div>
+          </div>
+          <div class="brew-stack">
+            <article class="brew-card">
+              <h2>Today's brew</h2>
+              <p>V60 · 18g : 270g · 2:45</p>
+              <div class="chips">
+                <span>Bright</span>
+                <span>Citrus</span>
+                <span>Floral</span>
+              </div>
+            </article>
+            <article class="brew-card">
+              <h3>Water profile</h3>
+              <p>Mineral blend: 120 ppm</p>
+              <p class="muted">Target: 92 C</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="notes" class="brew-board">
+          <div class="brew-journal">
+            <h2>Tasting journal</h2>
+            <article class="journal-entry">
+              <p class="entry-time">07:42 AM</p>
+              <h3>Berry lift</h3>
+              <p>Light finish, clean acidity, floral aroma.</p>
+              <span class="tag">Ethiopia</span>
+            </article>
+            <article class="journal-entry">
+              <p class="entry-time">11:20 AM</p>
+              <h3>Chocolate body</h3>
+              <p>Round texture with cocoa and almond.</p>
+              <span class="tag">Colombia</span>
+            </article>
+            <article class="journal-entry">
+              <p class="entry-time">03:10 PM</p>
+              <h3>Spice warmth</h3>
+              <p>Cardamom and caramel finish.</p>
+              <span class="tag">Guatemala</span>
+            </article>
+          </div>
+          <aside class="brew-side">
+            <div class="brew-photo">
+              <img
+                src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&q=80"
+                alt="Coffee beans and notebook"
+              />
+              <p class="media-caption">Lab notebook · Batch 14</p>
+            </div>
+            <ul class="brew-checks">
+              <li>Grinder calibration</li>
+              <li>Gooseneck kettle</li>
+              <li>Paper filters</li>
+              <li>Scale + timer</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section id="gear" class="brew-gear">
+          <div class="gear-grid">
+            <article class="gear-card">
+              <h3>Hand grinder</h3>
+              <p>Setting 18 clicks.</p>
+              <span class="tag">Daily</span>
+            </article>
+            <article class="gear-card">
+              <h3>Chemex</h3>
+              <p>Paper filter rinse.</p>
+              <span class="tag">Manual</span>
+            </article>
+            <article class="gear-card">
+              <h3>Cold brew tower</h3>
+              <p>12 hr drip cycle.</p>
+              <span class="tag">Overnight</span>
+            </article>
+          </div>
+          <div class="ratio-panel">
+            <h2>Ratio board</h2>
+            <p>Daily brew ratios by method.</p>
+            <div class="ratio-row">
+              <span>V60</span>
+              <strong>1 : 15</strong>
+            </div>
+            <div class="ratio-row">
+              <span>Aeropress</span>
+              <strong>1 : 14</strong>
+            </div>
+            <div class="ratio-row">
+              <span>Cold brew</span>
+              <strong>1 : 8</strong>
+            </div>
+          </div>
+        </section>
+
+        <section id="schedule" class="brew-timeline">
+          <div class="timeline-header">
+            <h2>Roast calendar</h2>
+            <p class="lead">Switch a day to preview the roast plan.</p>
+          </div>
+          <div class="timeline-row" role="tablist">
+            <button class="roast-btn is-active" type="button">Mon</button>
+            <button class="roast-btn" type="button">Wed</button>
+            <button class="roast-btn" type="button">Fri</button>
+          </div>
+          <div class="timeline-card">
+            <h3>Light roast focus</h3>
+            <p>Order green beans, calibrate grinder, update recipes.</p>
+          </div>
+        </section>
+
+        <section class="faq" id="faq">
+          <div class="timeline-header">
+            <h2>Brew FAQ</h2>
+            <p class="lead">Quick answers for clean extractions.</p>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-item">
+              <button class="faq-toggle" type="button" aria-expanded="false">
+                When do we change grind size?
+              </button>
+              <div class="faq-panel" hidden>
+                Adjust when extraction time shifts or flavor flattens.
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-toggle" type="button" aria-expanded="false">
+                What is the ideal water temp?
+              </button>
+              <div class="faq-panel" hidden>
+                Stay between 92-94 C for most light roasts.
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-toggle" type="button" aria-expanded="false">
+                How do we store beans?
+              </button>
+              <div class="faq-panel" hidden>
+                Use airtight containers away from heat and light.
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <h3>Coffee Lab</h3>
+            <p>Document brews, tune recipes, and track roasts.</p>
+          </div>
+          <div>
+            <p class="metric-label">Lab notes</p>
+            <p>Recipes</p>
+            <p>Tasting log</p>
+            <p>Gear list</p>
+          </div>
+          <div>
+            <p class="metric-label">Roast plan</p>
+            <p>Weekly schedule</p>
+            <p>Green inventory</p>
+            <p>Contact</p>
+          </div>
+          <div>
+            <p class="metric-label">Next tasting</p>
+            <button class="accent" type="button">Book cupping</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
